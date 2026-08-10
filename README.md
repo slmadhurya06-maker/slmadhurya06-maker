@@ -1,3 +1,5 @@
+<h1 align="center">Hi 👋, I'm Sinchana L Madhurya</h1>
+<h3 align="center">CSE-DS Student | Full Stack Learner</h3>
 # Hi, I'm Sinchana L Madhurya 👋
 
 🎓 Computer Science & Engineering (Data Science) Student
@@ -35,9 +37,16 @@ Building practical projects to strengthen problem-solving and development skills
 * Continuously learn emerging technologies
 
 ## Connect
+## Tech Stack
 
-GitHub: github.com/slmadhurya06-maker
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=slmadhurya06-maker&show_icons=true&theme=radical)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=slmadhurya06-maker&layout=compact&theme=radical)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
