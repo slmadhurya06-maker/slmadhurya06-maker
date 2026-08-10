@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Sinchana L Madhurya 👋
 
-<!--
-**slmadhurya06-maker/slmadhurya06-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science & Engineering (Data Science) Student
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 💻 Passionate about Web Development and Technology
+* 🌱 Currently learning Full Stack Development
+* 🚀 Exploring modern web technologies and open-source tools
+* 📚 Interested in Data Science, UI/UX Design, and Software Development
+
+## Technical Skills
+
+* HTML
+* CSS
+* JavaScript
+* React
+* Git & GitHub
+* SQL
+
+## Projects
+
+### Restaurant Menu Website
+
+An interactive restaurant menu application featuring category-based filtering, cart management, and billing functionality.
+
+### Academic & Personal Projects
+
+Building practical projects to strengthen problem-solving and development skills.
+
+## Goals
+
+* Enhance software development skills
+* Contribute to collaborative projects
+* Continuously learn emerging technologies
+
+## Connect
+
+GitHub: github.com/slmadhurya06-maker
