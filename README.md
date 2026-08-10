@@ -37,3 +37,7 @@ Building practical projects to strengthen problem-solving and development skills
 ## Connect
 
 GitHub: github.com/slmadhurya06-maker
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=slmadhurya06-maker&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=slmadhurya06-maker&layout=compact&theme=radical)
